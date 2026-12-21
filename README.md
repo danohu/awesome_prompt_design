@@ -22,7 +22,7 @@ To keep the main list on-topic, I've shuffled some resources onto separate pages
 
 ### Stable Diffusion
 
-* Search engines for images generated with Stable Diffusion: [Lexica](https://lexica.art/), [Stable Diffusion Web](https://stablediffusionweb.com/prompts)
+* Search engines for images generated with Stable Diffusion: [Lexica](https://lexica.art/), [Yeri AI Prompt Search (formerly Stable Diffusion Web)](https://yeri.ai/prompts)
 
 
 ## Text
